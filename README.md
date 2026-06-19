@@ -79,7 +79,7 @@ Para quienes trabajan con Claude, hay una skill basada en el framework completo 
 Permite consultar conceptos, diseñar planes de medición, diagnosticar implementaciones y tomar decisiones — como tener el book interactivo dentro de tu propio entorno.
 
 **Cómo usarla:**
-1. Descargá el archivo [`ga4-para-negocios.md`](./ga4-para-negocios.md)
+1. Descargá el archivo
 2. En Claude → creá un **Project** nuevo
 3. Subí el archivo como conocimiento del proyecto
 4. Empezá a consultarle sobre GA4, GTM, Data Layer, Consent Mode, auditorías o cualquier tema del book
@@ -93,4 +93,4 @@ Porque probablemente sea una conversación que nuestra industria viene evitando 
 
 ---
 
-*Por [Mate Cocido Growth Lab](https://growthlab.com.ar)*
+*Por [Mate Cocido Growth Lab](https://matecocido.growthlab.com.ar)*
